@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -33,6 +34,7 @@ Read `notes/mona-notes.md` and the existing `site/content/github-info.md` before
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Use only information supported by those official sources. Select recent updates that give developers practical GitHub guidance, fit the page's existing themes and editorial angle, and are not already covered. Keep additions short and useful, preserve the existing page structure and content, and cite each update with a descriptive link to its source. Do not invent details or make unrelated changes.
 
